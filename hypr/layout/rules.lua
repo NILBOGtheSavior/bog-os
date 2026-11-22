@@ -16,24 +16,22 @@ hl.window_rule({
 
 hl.window_rule({
 	name = "steam-app",
-	workspace = "name:games",
+	workspace = "special:gaming",
 	match = {
 		class = "^(steam_app_.*)$",
-		fullscreen = true,
 	},
 })
 
 hl.window_rule({
 	name = "gamescope",
-	workspace = "name:games",
-	confine_pointer = true,
-	border_size = 0,
-	rounding = 0,
-	no_shadow = true,
-	no_anim = true,
-	match = {
-		class = "gamescope",
-	},
+	workspace = "special:gaming",
+	match = { class = "^(gamescope)$" },
+})
+
+hl.window_rule({
+	name = "retroarch",
+	workspace = "special:gaming",
+	match = { class = "^(.*RetroArch)$" },
 })
 
 hl.window_rule({

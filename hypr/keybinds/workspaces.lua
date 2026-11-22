@@ -6,4 +6,4 @@ for i = 1, 10 do
 	hl.bind(AltShiftMod .. " + " .. key, hl.dsp.window.move({ workspace = i + 10 }))
 end
 
-hl.bind(Mod .. " + G", hl.dsp.focus({ workspace = "name:games" }))
+hl.bind("SUPER + G", hl.dsp.workspace.toggle_special("gaming"))

@@ -24,8 +24,6 @@ for _, monitor in ipairs(monitors) do
 end
 
 hl.workspace_rule({
-	workspace = "name:games",
+	workspace = "special:gaming",
 	monitor = "DP-3",
-	default_name = "",
-	on_created_empty = "foot",
 })

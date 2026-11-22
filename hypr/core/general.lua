@@ -31,6 +31,10 @@ hl.config({
 			passes = 2,
 			vibrancy = 0.1696,
 		},
+		dim_special = 0.4,
+		blur = {
+			special = true,
+		},
 	},
 	dwindle = {
 		preserve_split = true,
