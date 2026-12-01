@@ -19,3 +19,4 @@ hl.bind(ShiftMod .. " + J", hl.dsp.window.move({ direction = "down" }))
 -- Misc window
 hl.bind(Mod .. " + Q", hl.dsp.window.kill("activeWindow"))
 hl.bind(Mod .. " + P", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(Mod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
